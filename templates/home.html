@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row align-items-center justify-content-center min-vh-100">
+        <div class="col-lg-8 col-md-10">
+            <!-- Hero Section -->
+            <div class="text-center mb-5">
+                <div class="mb-4">
+                    <svg width="80" height="80" fill="#0d6efd" viewBox="0 0 16 16" class="mb-3">
+                        <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2zm13 2.383-4.708 2.825L15 11.105V5.383zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741z"/>
+                    </svg>
+                </div>
+                <h1 class="display-4 fw-bold text-dark mb-3">Email Sender Pro</h1>
+                <p class="lead text-muted mb-4">
+                    Send bulk emails effortlessly with our CSV-powered email campaign system
+                </p>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="row mb-5">
+                <div class="col-md-6 mb-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <svg width="40" height="40" fill="#198754" viewBox="0 0 16 16" class="mx-auto mb-3">
+                            <path d="M8 11a.5.5 0 0 0 .5-.5V8.5H11a.5.5 0 0 0 0-1h-2.5V5.5a.5.5 0 0 0-1 0v2H5a.5.5 0 0 0 0 1h2.5v2a.5.5 0 0 0 .5.5z"/>
+                            <path d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"/>
+                        </svg>
+                        <h5 class="fw-bold mb-2">Easy CSV Upload</h5>
+                        <p class="text-muted small">Upload CSV files with email lists instantly</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <svg width="40" height="40" fill="#0dcaf0" viewBox="0 0 16 16" class="mx-auto mb-3">
+                            <path d="M15.854.642a.5.5 0 0 0-.49.123l-15 15a.5.5 0 0 0 .236.765l4.5 1.5a.5.5 0 0 0 .582-.411l1.21-4.84 4.84-1.21.41.582a.5.5 0 0 0 .765.236l15-15a.5.5 0 0 0-.123-.49z"/>
+                        </svg>
+                        <h5 class="fw-bold mb-2">Bulk Messaging</h5>
+                        <p class="text-muted small">Send personalized emails to thousands instantly</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-5">
+                <div class="col-md-6 mb-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <svg width="40" height="40" fill="#ffc107" viewBox="0 0 16 16" class="mx-auto mb-3">
+                            <path d="M1 14s-1 0-1-1 0-4 6-4 6 3 6 4-1 1-1 1H1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/>
+                        </svg>
+                        <h5 class="fw-bold mb-2">Task Tracking</h5>
+                        <p class="text-muted small">Real-time monitoring and task status updates</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <svg width="40" height="40" fill="#6f42c1" viewBox="0 0 16 16" class="mx-auto mb-3">
+                            <path d="M16 12.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 12.5v-11A1.5 1.5 0 0 1 1.5 0h13A1.5 1.5 0 0 1 16 1.5v11z"/>
+                        </svg>
+                        <h5 class="fw-bold mb-2">Async Processing</h5>
+                        <p class="text-muted small">Powered by Celery for fast email delivery</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="d-grid gap-3 mb-4">
+                <a href="{% url 'upload_csv' %}" class="btn btn-primary btn-lg fw-bold">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16" class="me-2">
+                        <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/>
+                        <path d="M7.646 1.646a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1-.708.708L8.5 2.707V11.5a.5.5 0 0 1-1 0V2.707L5.354 4.854a.5.5 0 1 1-.708-.708l3-3z"/>
+                    </svg>
+                    Start Uploading CSV
+                </a>
+            </div>
+
+            <!-- Info Section -->
+            <div class="alert alert-info border-0 text-center" role="alert">
+                <strong>How it works:</strong> Upload a CSV → Enter message → Send to all contacts → Track progress
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    body {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+    }
+
+    .container {
+        background: transparent;
+    }
+
+    .min-vh-100 {
+        min-height: 100vh;
+    }
+
+    .card {
+        border-radius: 10px;
+        transition: all 0.3s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2) !important;
+    }
+
+    .btn-primary {
+        border-radius: 8px;
+        background: linear-gradient(135deg, #0d6efd 0%, #0dcaf0 100%);
+        border: none;
+        transition: all 0.3s ease;
+    }
+
+    .btn-primary:hover {
+        transform: scale(1.02);
+        box-shadow: 0 5px 20px rgba(13, 110, 253, 0.4);
+    }
+
+    .display-4 {
+        font-size: 3rem;
+        letter-spacing: -1px;
+    }
+
+    @media (max-width: 768px) {
+        .display-4 {
+            font-size: 2rem;
+        }
+
+        .lead {
+            font-size: 1rem;
+        }
+    }
+</style>
+{% endblock content %}
